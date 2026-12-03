@@ -1,0 +1,4 @@
+# 只追蹤 API 文件，其餘規格、計畫與備份不進版控
+*
+!.gitignore
+!welfare-api.md
